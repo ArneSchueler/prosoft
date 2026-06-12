@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-on-error-container: #93000a;
+  --color-on-surface: #191c1e;
+  --color-inverse-primary: #b9c3ff;
+  --color-error-container: #ffdad6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f4f6;
+  --color-surface-tint: #0b47f6;
+  --color-on-secondary-container: #4c587f;
+  --color-on-primary: #ffffff;
+  --color-surface-variant: #e0e3e5;
+  --color-secondary: #515d84;
+  --color-secondary-fixed-dim: #b9c5f2;
+  --color-surface-dim: #d8dadc;
+  --color-secondary-container: #c4d0fd;
+  --color-surface-bright: #f7f9fb;
+  --color-on-secondary: #ffffff;
+  --color-inverse-surface: #2d3133;
+  --color-primary-fixed-dim: #b9c3ff;
+  --color-on-surface-variant: #434656;
+  --color-tertiary: #48505b;
+  --color-on-primary-container: #e3e5ff;
+  --color-tertiary-fixed: #dbe3f1;
+  --color-surface: #f7f9fb;
+  --color-outline-variant: #c4c5d9;
+  --color-surface-container-high: #e6e8ea;
+  --color-on-primary-fixed: #001257;
+  --color-primary-fixed: #dde1ff;
+  --color-inverse-on-surface: #eff1f3;
+  --color-on-tertiary-fixed-variant: #3f4752;
+  --color-on-primary-fixed-variant: #0034c0;
+  --color-tertiary-container: #606874;
+  --color-on-tertiary-container: #dfe7f5;
+  --color-secondary-fixed: #dbe1ff;
+  --color-background: #f7f9fb;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-fixed: #141c26;
+  --color-error: #ba1a1a;
+  --color-outline: #747688;
+  --color-surface-container-highest: #e0e3e5;
+  --color-primary: #003ad5;
+  --color-surface-container: #eceef0;
+  --color-on-error: #ffffff;
+  --color-on-secondary-fixed: #0b1a3d;
+  --color-primary-container: #2152ff;
+  --color-on-background: #191c1e;
+  --color-on-secondary-fixed-variant: #39456b;
+  --color-tertiary-fixed-dim: #bfc7d4;
+
+  --spacing-margin-mobile: 16px;
+  --spacing-gutter: 24px;
+  --spacing-stack-lg: 32px;
+  --spacing-section-padding: 80px;
+  --spacing-container-max: 1200px;
+  --spacing-stack-sm: 8px;
+  --spacing-stack-md: 16px;
+
+  --font-body-lg: "Hanken Grotesk", sans-serif;
+  --font-label-bold: "Hanken Grotesk", sans-serif;
+  --font-headline-lg: "Hanken Grotesk", sans-serif;
+  --font-headline-md: "Hanken Grotesk", sans-serif;
+  --font-headline-xl: "Hanken Grotesk", sans-serif;
+  --font-button: "Hanken Grotesk", sans-serif;
+  --font-headline-lg-mobile: "Hanken Grotesk", sans-serif;
+  --font-body-md: "Hanken Grotesk", sans-serif;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-label-bold: 14px;
+  --text-label-bold--line-height: 20px;
+  --text-label-bold--font-weight: 600;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--letter-spacing: -0.01em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-xl: 48px;
+  --text-headline-xl--line-height: 56px;
+  --text-headline-xl--letter-spacing: -0.02em;
+  --text-headline-xl--font-weight: 700;
+
+  --text-button: 16px;
+  --text-button--line-height: 24px;
+  --text-button--font-weight: 600;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 36px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+}
+
+@layer base {
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+}
+
+@layer components {
+  .hover-lift {
+    @apply transition-transform duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:-translate-y-2 hover:shadow-[0_4px_20px_rgba(13,27,62,0.05)];
+  }
+  .hero-gradient {
+    background: linear-gradient(
+      to right,
+      rgba(247, 249, 251, 0.95) 30%,
+      rgba(247, 249, 251, 0.1) 100%
+    );
+  }
+  .form-input-focus:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 1px var(--color-primary);
+  }
+}

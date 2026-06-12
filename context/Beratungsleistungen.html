@@ -1,0 +1,651 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Beratungsleistungen | prosoft-Beratung</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error-container": "#93000a",
+              "on-surface": "#191c1e",
+              "inverse-primary": "#b9c3ff",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "surface-tint": "#0b47f6",
+              "on-secondary-container": "#4c587f",
+              "on-primary": "#ffffff",
+              "surface-variant": "#e0e3e5",
+              secondary: "#515d84",
+              "secondary-fixed-dim": "#b9c5f2",
+              "surface-dim": "#d8dadc",
+              "secondary-container": "#c4d0fd",
+              "surface-bright": "#f7f9fb",
+              "on-secondary": "#ffffff",
+              "inverse-surface": "#2d3133",
+              "primary-fixed-dim": "#b9c3ff",
+              "on-surface-variant": "#434656",
+              tertiary: "#48505b",
+              "on-primary-container": "#e3e5ff",
+              "tertiary-fixed": "#dbe3f1",
+              surface: "#f7f9fb",
+              "outline-variant": "#c4c5d9",
+              "surface-container-high": "#e6e8ea",
+              "on-primary-fixed": "#001257",
+              "primary-fixed": "#dde1ff",
+              "inverse-on-surface": "#eff1f3",
+              "on-tertiary-fixed-variant": "#3f4752",
+              "on-primary-fixed-variant": "#0034c0",
+              "tertiary-container": "#606874",
+              "on-tertiary-container": "#dfe7f5",
+              "secondary-fixed": "#dbe1ff",
+              background: "#f7f9fb",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed": "#141c26",
+              error: "#ba1a1a",
+              outline: "#747688",
+              "surface-container-highest": "#e0e3e5",
+              primary: "#003ad5",
+              "surface-container": "#eceef0",
+              "on-error": "#ffffff",
+              "on-secondary-fixed": "#0b1a3d",
+              "primary-container": "#2152ff",
+              "on-background": "#191c1e",
+              "on-secondary-fixed-variant": "#39456b",
+              "tertiary-fixed-dim": "#bfc7d4",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "margin-mobile": "16px",
+              gutter: "24px",
+              "stack-lg": "32px",
+              "section-padding": "80px",
+              "container-max": "1200px",
+              "stack-sm": "8px",
+              "stack-md": "16px",
+            },
+            fontFamily: {
+              "body-lg": ["Hanken Grotesk"],
+              "label-bold": ["Hanken Grotesk"],
+              "headline-lg": ["Hanken Grotesk"],
+              "headline-md": ["Hanken Grotesk"],
+              "headline-xl": ["Hanken Grotesk"],
+              button: ["Hanken Grotesk"],
+              "headline-lg-mobile": ["Hanken Grotesk"],
+              "body-md": ["Hanken Grotesk"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "label-bold": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-xl": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              button: ["16px", { lineHeight: "24px", fontWeight: "600" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "700" },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden"
+  >
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant shadow-sm"
+    >
+      <div
+        class="max-w-container-max mx-auto flex justify-between items-center px-gutter py-4"
+      >
+        <a
+          class="font-headline-md text-headline-md text-primary font-bold"
+          href="#"
+          >prosoft-Beratung</a
+        >
+        <div class="hidden md:flex gap-8 items-center">
+          <a
+            class="font-button text-button text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95"
+            href="#"
+            >Home</a
+          >
+          <a
+            class="font-button text-button text-primary border-b-2 border-primary pb-1 transition-colors duration-200 active:scale-95"
+            href="#"
+            >Beratungsleistung</a
+          >
+          <a
+            class="font-button text-button text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95"
+            href="#"
+            >Über uns</a
+          >
+          <a
+            class="font-button text-button text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95"
+            href="#"
+            >Kontakt</a
+          >
+          <button
+            class="bg-primary text-on-primary px-6 py-2 rounded-lg font-button text-button hover:bg-primary-container transition-all active:scale-95 flex items-center gap-2 group"
+          >
+            Termin buchen
+            <span
+              class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform"
+              >arrow_forward</span
+            >
+          </button>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button
+          class="md:hidden text-primary"
+          onclick="
+            document.getElementById('mobile-nav').classList.toggle('hidden')
+          "
+        >
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </nav>
+    <!-- Mobile Nav Overlay -->
+    <div
+      class="hidden fixed inset-0 z-[60] bg-surface p-6 flex flex-col gap-6 md:hidden"
+      id="mobile-nav"
+    >
+      <div class="flex justify-between items-center mb-8">
+        <span class="font-headline-md text-primary font-bold">Menu</span>
+        <button
+          onclick="
+            document.getElementById('mobile-nav').classList.add('hidden')
+          "
+        >
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <a class="font-headline-lg text-on-surface" href="#">Home</a>
+      <a class="font-headline-lg text-primary" href="#">Beratungsleistung</a>
+      <a class="font-headline-lg text-on-surface" href="#">Über uns</a>
+      <a class="font-headline-lg text-on-surface" href="#">Kontakt</a>
+      <button
+        class="bg-primary text-on-primary w-full py-4 rounded-lg font-button text-button mt-auto"
+      >
+        Termin buchen
+      </button>
+    </div>
+    <main class="pt-32 pb-section-padding">
+      <!-- Hero Section -->
+      <section class="max-w-container-max mx-auto px-gutter mb-section-padding">
+        <div class="max-w-3xl">
+          <span
+            class="text-primary font-label-bold text-label-bold mb-4 block uppercase tracking-wider"
+            >Expertise &amp; Effizienz</span
+          >
+          <h1
+            class="font-headline-xl text-headline-xl text-on-surface mb-6 leading-tight"
+          >
+            Unsere Beratungsleistungen im Überblick
+          </h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Wir optimieren Ihre operativen Prozesse mit strategischem Weitblick.
+            Entdecken Sie unsere spezialisierten Beratungsfelder für eine
+            nachhaltige Unternehmensführung.
+          </p>
+        </div>
+      </section>
+      <!-- Detailed Services Grid -->
+      <div class="max-w-container-max mx-auto px-gutter space-y-stack-lg">
+        <!-- 1. Unterhaltsreinigung (Image Right) -->
+        <section
+          class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center bg-surface-container-low p-8 md:p-12 rounded-xl border border-outline-variant/30"
+        >
+          <div class="md:col-span-7 space-y-6">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary"
+              >
+                <span
+                  class="material-symbols-outlined"
+                  data-icon="cleaning_services"
+                  >cleaning_services</span
+                >
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Unterhaltsreinigung
+              </h2>
+            </div>
+            <p class="font-body-lg text-on-surface-variant">
+              Sichern Sie die Werthaltung Ihrer Immobilien durch strukturierte
+              Reinigungskonzepte. Wir unterstützen Sie bei der Implementierung
+              messbarer Qualitätsstandards und effizienter Intervallplanungen.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Detaillierte Ist-Zustand Analyse</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Einführung von Leistungsverzeichnissen</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Regelmäßige Qualitätsaudits</span>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-5">
+            <div
+              class="aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant"
+            >
+              <img
+                alt="Professional cleaning service"
+                class="w-full h-full object-cover hover:grayscale-0 transition-all duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMu2i4nwHPNF2VrxbLcDM9HZt-g9O7XGuMs4tv2jI4FKFCDtU2Iw5SfvbW_bueTFNX4N8OrXn8KLoXIHZgNnAJdg-mbSaz7DzE5Ni3hsvpAYhCmtf9hrD_S6mmrldscFLZpzt0-IRq7eq2qk6sEzYrQNAZiU-OGT7FCrKB4Qtvpkdz0wAATaifdsvwUlrj8l92duV08vYUWL8hMdBS_N94uj_7zouwAvyh0_jSQo3RpA_d4hZFmrIkLW8WkFdyvMfP27NzDDZ4KVc"
+              />
+            </div>
+          </div>
+        </section>
+        <!-- 2. Küche & Gastronomie (Image Left) -->
+        <section
+          class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center bg-surface-container-lowest p-8 md:p-12 rounded-xl border border-outline-variant/30"
+        >
+          <div class="md:col-span-5 order-2 md:order-1">
+            <div
+              class="aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant"
+            >
+              <img
+                alt="Commercial kitchen"
+                class="w-full h-full object-cover hover:grayscale-0 transition-all duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEAHaF1fbsgM_SckJl9wYdFhdecz2JLM2mXVWRNZzGpr6kR0727tEywqr0hXWBeW6dG97ePzdzUZdmXjjEb6F0lAbglYtOMOnWa-NMSAgjwljQZMxstotQTXleLnXRPAEX4MJEX6Y-cDiIRG4Pbk5fyxS9XAIIYcSIJJ9791sHHBYwSGZfoQQsUIhxokG-Wi5JRhi1tpUMZZeNPBCBkXTBfw5H0-aDwHqs9nQN167FQeM9UURWHKksq0Ca5ur2v5FTpD3NAxugR_U"
+              />
+            </div>
+          </div>
+          <div class="md:col-span-7 order-1 md:order-2 space-y-6">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary"
+              >
+                <span class="material-symbols-outlined" data-icon="restaurant"
+                  >restaurant</span
+                >
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Küche &amp; Gastronomie
+              </h2>
+            </div>
+            <p class="font-body-lg text-on-surface-variant">
+              Optimierung von Prozessabläufen in der Gemeinschaftsverpflegung.
+              Wir entwickeln Hygienekonzepte (HACCP), die nicht nur sicher,
+              sondern auch wirtschaftlich rentabel sind.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>HACCP-Konformitätsprüfungen</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Wirtschaftliche Speisenplanung</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Personalbedarfsrechnungen</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <!-- 3. Wachdienst & Sicherheit (Image Right) -->
+        <section
+          class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center bg-surface-container-low p-8 md:p-12 rounded-xl border border-outline-variant/30"
+        >
+          <div class="md:col-span-7 space-y-6">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary"
+              >
+                <span class="material-symbols-outlined" data-icon="shield"
+                  >shield</span
+                >
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Wachdienst &amp; Sicherheit
+              </h2>
+            </div>
+            <p class="font-body-lg text-on-surface-variant">
+              Sicherheitsprozesse auf dem Prüfstand. Wir analysieren Ihre
+              aktuelle Sicherheitsinfrastruktur hinsichtlich Effektivität und
+              Wirtschaftlichkeit zur Risikominimierung.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Gefährdungsbeurteilungen</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Effiziente Personalsteuerung</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Technik-Infrastruktur-Check</span>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-5">
+            <div
+              class="aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant"
+            >
+              <img
+                alt="Security monitoring"
+                class="w-full h-full object-cover hover:grayscale-0 transition-all duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKo5Qqp-1ogXgPX_mixX6iNgMCJ-Rnx3mi79iY-Qb4Qqe016UNz9ONbJ9KdAldNn-dwGVLXKwtGGgonatZ-xWLvAZaD1yJnOBS2r4hpfufG-uA0j8RNe7E5PKstHdOypnDFaTc_QqXePjWrt7QveS3TnGe4efYUVIgX9Q6xp7Uq6w0wFj8EJF4bzDDJ6QgikAshoAhnL8lqczGIA0zcw4wj7Kjb6aWiNVVeM6t7zDTykDh91TsBWcyjwdbaidy2m6IHdO9fYywwgc"
+              />
+            </div>
+          </div>
+        </section>
+        <!-- 4. Finanzdienstleistungen (Image Left) -->
+        <section
+          class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center bg-surface-container-lowest p-8 md:p-12 rounded-xl border border-outline-variant/30"
+        >
+          <div class="md:col-span-5 order-2 md:order-1">
+            <div
+              class="aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant"
+            >
+              <img
+                alt="Financial charts"
+                class="w-full h-full object-cover hover:grayscale-0 transition-all duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmDkR4nf8C4leWYGtATcVq7IcUKbebJmXP5-EbtWjO2O0kfdZEGsxd8JbmiTiWdj4b3BAVGvznYRR1csRcXTk4Z1P4FM_LBEvKQUZymkfo_bSlT5n4vOkLRYLyj7KpBoN7HaexrvdaiMcQOYFEZNeLLsT8-7zicn63G3qrBwtcLJfQo5mC8_kPChz-09UW5jJJmr7CrBBeB9puSGHnq71nHyhZvkn18AkKV7-dsSJUTFKFm5rEkXDNS_fQsVd0KnBY8f4UanKN3-w"
+              />
+            </div>
+          </div>
+          <div class="md:col-span-7 order-1 md:order-2 space-y-6">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary"
+              >
+                <span class="material-symbols-outlined" data-icon="payments"
+                  >payments</span
+                >
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Finanzdienstleistungen
+              </h2>
+            </div>
+            <p class="font-body-lg text-on-surface-variant">
+              Fundierte Marktvergleiche und Beratung zu Beteiligungsmodellen.
+              Wir helfen Ihnen, finanzielle Spielräume zu schaffen und Ihre
+              Kostenstrukturen transparent zu gestalten.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Strategisches Benchmarking</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Mitarbeiterbeteiligungs-Modelle</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Kosten-Nutzen-Analysen</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <!-- 5. Hol- und Bringdienste (Image Right) -->
+        <section
+          class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center bg-surface-container-low p-8 md:p-12 rounded-xl border border-outline-variant/30"
+        >
+          <div class="md:col-span-7 space-y-6">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary"
+              >
+                <span
+                  class="material-symbols-outlined"
+                  data-icon="local_shipping"
+                  >local_shipping</span
+                >
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Hol- und Bringdienste
+              </h2>
+            </div>
+            <p class="font-body-lg text-on-surface-variant">
+              Gezielte Neugliederung Ihrer internen Logistik. Wir optimieren
+              Transportprozesse, um Wegezeiten zu verkürzen und die Effizienz
+              Ihres Personals zu maximieren.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Analyse interner Logistikwege</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Reduktion unproduktiver Wegezeiten</span>
+              </li>
+              <li class="flex items-center gap-3 text-on-surface">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >check_circle</span
+                >
+                <span>Infrastruktur-Check Fuhrpark</span>
+              </li>
+            </ul>
+            <button
+              class="mt-4 bg-primary text-on-primary px-8 py-4 rounded-lg font-button text-button hover:bg-primary-container transition-all active:scale-95 shadow-md"
+            >
+              Logistik-Check anfragen
+            </button>
+          </div>
+          <div class="md:col-span-5">
+            <div
+              class="aspect-[4/3] rounded-xl overflow-hidden bg-surface-variant"
+            >
+              <img
+                alt="Organized logistics and delivery van"
+                class="w-full h-full object-cover hover:grayscale-0 transition-all duration-700"
+                src="https://lh3.googleusercontent.com/aida/ADBb0ujJxqGR3SnGraCXKXWjaUlvfOGXV6ReRIlM_zcnbgTFIdCj0s4rOdyR6oXRL55sY9NRMR9KpVHWQdvAHXDwVrGTurdWpWAeCukghURYAAoOgzUEvEmf7FvDPkRH6JQDsbxgm_RT2Lil5LZBOIAodSHICp7C9KMRfF03wK3rUNodz_VanEVNePkBxu3cQZmcVXsBuvpYbDHg72AnzNmQvzHnGzOGbWKTHpXburKVTmfGb4zAKlIsPg_5NEU"
+              />
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant">
+      <div class="max-w-container-max mx-auto px-gutter py-section-padding">
+        <div class="flex flex-col md:flex-row justify-between gap-12">
+          <div class="space-y-6 max-w-sm">
+            <div
+              class="font-headline-sm text-headline-sm text-primary font-bold"
+            >
+              prosoft-Beratung
+            </div>
+            <p class="font-body-md text-on-surface-variant">
+              Ihr Partner für operative Exzellenz und strategische Beratung im
+              Facility Management und Unternehmensservice.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-16">
+            <div class="flex flex-col gap-4">
+              <span class="font-label-bold text-on-surface">Services</span>
+              <a
+                class="text-on-surface-variant hover:text-primary transition-all"
+                href="#"
+                >Reinigung</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary transition-all"
+                href="#"
+                >Sicherheit</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary transition-all"
+                href="#"
+                >Logistik</a
+              >
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="font-label-bold text-on-surface">Unternehmen</span>
+              <a
+                class="text-on-surface-variant hover:text-primary transition-all"
+                href="#"
+                >Über uns</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary transition-all"
+                href="#"
+                >Karriere</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary transition-all"
+                href="#"
+                >Blog</a
+              >
+            </div>
+            <div class="flex flex-col gap-4">
+              <span class="font-label-bold text-on-surface">Rechtliches</span>
+              <a
+                class="text-on-surface-variant hover:text-primary underline transition-all"
+                href="#"
+                >Impressum</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary underline transition-all"
+                href="#"
+                >Datenschutz</a
+              >
+              <a
+                class="text-on-surface-variant hover:text-primary underline transition-all"
+                href="#"
+                >AGB</a
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <span class="font-body-md text-on-surface-variant"
+            >© 2024 prosoft-Beratung. Alle Rechte vorbehalten.</span
+          >
+          <div class="flex gap-6">
+            <a
+              class="text-primary hover:opacity-100 opacity-80 transition-opacity"
+              href="#"
+            >
+              <span class="material-symbols-outlined">language</span>
+            </a>
+            <a
+              class="text-primary hover:opacity-100 opacity-80 transition-opacity"
+              href="#"
+            >
+              <span class="material-symbols-outlined">mail</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Simple scroll reveal effect for sections
+      const observerOptions = {
+        threshold: 0.1,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("opacity-100", "translate-y-0");
+            entry.target.classList.remove("opacity-0", "translate-y-8");
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll("section").forEach((el) => {
+        el.classList.add(
+          "transition-all",
+          "duration-700",
+          "opacity-0",
+          "translate-y-8",
+        );
+        observer.observe(el);
+      });
+    </script>
+  </body>
+</html>
